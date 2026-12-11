@@ -1,1 +1,1 @@
-# SQL-Case-Study-PixelPlay-Gaming-Caf-
+# SQL-Case-Study-PixelPlay-Gaming-Cafe
